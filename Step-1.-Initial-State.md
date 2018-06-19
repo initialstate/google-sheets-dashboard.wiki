@@ -1,7 +1,9 @@
 ### Sign Up
 
-Signing up for Initial State is easy! Just go to initialstate.com/register to create your account. Type in your email, password, click register and you’re done!
+Signing up for Initial State is easy! Just go to [initialstate.com/register](https://app.initialstate.com/#/register) to create your account. Type in your email, password, click register and you’re done!
 
+
+***
 
 ### Create a home for your Google Sheets data
 
