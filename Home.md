@@ -12,3 +12,5 @@ Well, now you can! Using a custom script in Google Sheets, we’re able to turn 
 2. A Gmail account for Google Sheets
 3. A spreadsheet that you want to turn into visualizations
 
+[**Step 1**: Initial State >>](Step-1.-Initial-State)
+
