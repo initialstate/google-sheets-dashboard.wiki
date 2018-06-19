@@ -23,4 +23,4 @@ This is where you’ll create a location for your data to post.
 
 Once you’ve gone through those steps, you’ll see you’ve created a new bucket ready to fill up with some data.
 
-[<< Introduction](Home) - [**Step 2**: Get a Gmail Account >>](Step-2.-Get-a-Gmail-Account)
+[<< **Introduction**](Home) - [**Step 2**: Get a Gmail Account >>](Step-2.-Get-a-Gmail-Account)
