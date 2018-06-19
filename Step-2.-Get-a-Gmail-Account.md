@@ -1,0 +1,3 @@
+Most people have a Gmail account, but if for some reason you don’t then have no fear. It’s free, and super easy to sign up and use. It’s so easy that… I’m just going to tell you to Google this step if you can’t figure it out on your own.
+
+[<< **Step 1**: Initial State](Step-1.-Initial-State) - [**Step 3**: Turn your Spreadsheet into a Live Dashboard >>](Step-3.-Turn-your-Spreadsheet-into-a-Live-Dashboard)
