@@ -45,9 +45,7 @@ if (value != null && value === value) { //If I want it to just not send a value 
 //}
 ```
 
-7. Go back to your spreadsheet and use your function. Here I’ve just created a test sheet with data from total views on one of my personal websites. You can see that I created a daily, monthly and total view column. For the sake of this example, I am just calculating monthly and total views. I put this formula in my total views cell:
-
-`=InitialState(SUM(B:B),D1)`
+7. Go back to your spreadsheet and use your function. Here I’ve just created a test sheet with data from total views on one of my personal websites. You can see that I created a daily, monthly and total view column. For the sake of this example, I am just calculating monthly and total views. I put this formula in my total views cell: `=InitialState(SUM(B:B),D1)`
 
 <p align="center">
 <img width="40%" src="http://ecbiz126.inmotionhosting.com/~initia11/blog/wp-content/uploads/2016/11/Screen-Shot-2016-11-01-at-9.53.29-AM.png"></p>
